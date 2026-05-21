@@ -1,0 +1,252 @@
+
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gelson José | Página Pessoal</title>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body{
+      background: #ccefff;
+      overflow-x: hidden;
+      color:#03314b;
+    }
+
+
+    .bolha{
+      position:absolute;
+      border-radius:50%;
+      background: rgba(255,255,255,0.3);
+      animation: subir 12s infinite linear;
+    }
+
+    .bolha:nth-child(1){
+      width:80px;
+      height:80px;
+      left:10%;
+      animation-duration:10s;
+    }
+
+    .bolha:nth-child(2){
+      width:120px;
+      height:120px;
+      left:70%;
+      animation-duration:15s;
+    }
+
+    .bolha:nth-child(3){
+      width:60px;
+      height:60px;
+      left:40%;
+      animation-duration:12s;
+    }
+
+    @keyframes subir{
+      0%{
+        transform:translateY(100vh);
+        opacity:0;
+      }
+
+      100%{
+        transform:translateY(-120vh);
+        opacity:1;
+      }
+    }
+
+    header{
+      background: linear-gradient(135deg,#66c7ff,#3399ff);
+      height: 350px;
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      color:white;
+      position:relative;
+      overflow:hidden;
+    }
+
+    .foto{
+      width:150px;
+      height:150px;
+      border-radius:50%;
+      border:5px solid white;
+      background:white;
+      overflow:hidden;
+      margin-bottom:20px;
+      box-shadow:0 5px 20px rgba(0,0,0,0.2);
+      animation: aparecer 2s ease;
+    }
+
+    .foto img{
+      width:100%;
+      height:100%;
+      object-fit:cover;
+    }
+
+    @keyframes aparecer{
+      from{
+        opacity:0;
+        transform:translateY(40px);
+      }
+
+      to{
+        opacity:1;
+        transform:translateY(0);
+      }
+    }
+
+    header h1{
+      font-size:45px;
+      margin-bottom:10px;
+      animation: aparecer 2s ease;
+    }
+
+    header p{
+      font-size:20px;
+      animation: aparecer 3s ease;
+    }
+
+    .container{
+      width:90%;
+      max-width:1000px;
+      margin:auto;
+      padding:50px 0;
+    }
+
+    .card{
+      background:white;
+      padding:30px;
+      margin-bottom:30px;
+      border-radius:20px;
+      box-shadow:0 5px 15px rgba(0,0,0,0.1);
+      transition:0.4s;
+      animation: aparecer 1.5s ease;
+    }
+
+    .card:hover{
+      transform:translateY(-10px);
+    }
+
+    .card h2{
+      color:#0077cc;
+      margin-bottom:20px;
+      font-size:28px;
+    }
+
+    .card p{
+      line-height:1.8;
+      font-size:18px;
+    }
+
+    ul{
+      padding-left:25px;
+    }
+
+    ul li{
+      margin-bottom:12px;
+      font-size:18px;
+    }
+
+    footer{
+      background:#3399ff;
+      color:white;
+      text-align:center;
+      padding:20px;
+      margin-top:30px;
+      font-size:18px;
+    }
+
+    @media(max-width:700px){
+
+      header h1{
+        font-size:30px;
+      }
+
+      .foto{
+        width:120px;
+        height:120px;
+      }
+
+      .card h2{
+        font-size:24px;
+      }
+
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- BOLHAS ANIMADAS -->
+  <div class="bolha"></div>
+  <div class="bolha"></div>
+  <div class="bolha"></div>
+
+  <header>
+
+    <div class="foto">
+
+<img src="Gelson.jpg" alt="Imagem do Gelson">
+   
+</div>
+
+    <h1>Olá!</h1>
+
+    <p>Gelson José é o meu nome</p>
+
+  </header>
+
+  <div class="container">
+
+    <div class="card">
+      <h2>Sobre Mim</h2>
+
+      <p>
+        Tenho 18 anos de idade, proveniente do município de Viana Caop B.
+      </p>
+
+      <br>
+
+      <p>
+        Sou estudante do curso de Informática no Instituto Politécnico do Kilamba Kiaxi Nova Vida.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>Meus Passatempos</h2>
+
+      <ul>
+        <li>Conversar com a minha namorada</li>
+        <li>Estar na internet</li>
+        <li>Jogar Efootball</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>Coisas que eu não gosto</h2>
+
+      <ul>
+        <li>Andar ao sol</li>
+        <li>Brigar por coisas fúteis</li>
+        <li>Jogar futebol constantemente</li>
+      </ul>
+    </div>
+
+  </div>
+
+  <footer>
+    © 2026 | Página pessoal de Gelson José
+  </footer>
+
+</body>
+</html>
